@@ -1,0 +1,4 @@
+Search 23
+Insert 101
+Search 99
+Delete 15
