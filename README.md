@@ -11,7 +11,7 @@ Programming assignments from my courses at Seoul National University, Spring 202
 | Fall 2024 | [`2024-2_programming-practice`](2024-2_programming-practice/) | Programming Practice (프로그래밍연습) | C |
 | Fall 2025 | [`2025-2_algorithms`](2025-2_algorithms/) | Algorithms (알고리즘) | Python |
 | Spring 2026 | [`2026-1_computer-architecture`](2026-1_computer-architecture/) | Computer Architecture | RISC-V assembly, Verilog, C |
-| Fall 2026 | [`2026-2_mobile-computing`](2026-2_mobile-computing/) | Mobile Computing | Python (PyTorch, LiteRT) |
+| Fall 2026 | [`2026-2_mobile-computing`](2026-2_mobile-computing/) | Mobile Computing and Its Applications | Python (PyTorch, LiteRT) |
 | Fall 2026 | [`2026-2_swpp`](2026-2_swpp/) | Principles and Practices of Software Development | Python (Django, LangGraph), Kotlin |
 
 Course-provided starter code is included only where my work is written inside it.

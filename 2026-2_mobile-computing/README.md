@@ -1,4 +1,4 @@
-# Mobile Computing
+# Mobile Computing and Its Applications
 
 Seoul National University, Fall 2026.
 
